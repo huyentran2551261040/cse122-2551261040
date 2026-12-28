@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 16 — Danh sách việc cần làm (To-do List)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>CSE122 — Ứng dụng JavaScript</h1>
+    </header>
+
+    <main class="todo-wrapper">
+        <article class="todo-app">
+            <header class="app-header">
+                <h2>Danh sách việc cần làm</h2>
+                <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+            </header>
+
+            <form class="add-form" id="add-form">
+                <label class="sr-only" for="task-input">Tên công việc mới</label>
+                <input type="text" id="task-input" placeholder="Nhập công việc cần làm..." autocomplete="off">
+                <button type="submit" class="add-btn">Thêm</button>
+            </form>
+
+            <ul class="task-list" id="task-list"></ul>
+
+            <p class="task-count" id="task-count" aria-live="polite"></p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Trần Thanh Huyền · MSSV 2551261040 · CSE122</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
