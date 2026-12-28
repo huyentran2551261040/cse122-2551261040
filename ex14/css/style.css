@@ -1,0 +1,107 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.site-header {
+  padding: 18px;
+  background-color: #2e7d32;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffeb3b;
+}
+
+.wonder-page {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.intro {
+  margin: 0;
+  padding: 14px 24px;
+  font-style: italic;
+  color: #1b5e20;
+  border-bottom: 1px solid #e0e6df;
+}
+
+.wonder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.wonder-card {
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.wonder-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid #2e7d32;
+}
+
+.wonder-card h2 {
+  margin: 12px 14px 6px;
+  font-size: 1.05rem;
+  color: #1b5e20;
+}
+
+.wonder-card p {
+  margin: 0 14px 14px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.site-footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+  border-top: 1px solid #e0e6df;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .wonder-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .wonder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header h1 {
+    font-size: 1.4rem;
+  }
+}
