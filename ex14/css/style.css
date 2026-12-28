@@ -90,6 +90,25 @@ body {
   margin: 0;
 }
 
+/* Khung thay thế khi ảnh chưa có trong images/ (do js/script.js thêm vào) */
+.image-missing {
+  display: none;
+}
+
+.image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  color: #1b5e20;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  border-bottom: 3px solid #2e7d32;
+}
+
 @media (max-width: 760px) {
   .wonder-grid {
     grid-template-columns: repeat(2, 1fr);

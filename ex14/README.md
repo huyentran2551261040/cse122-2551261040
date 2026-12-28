@@ -18,6 +18,8 @@ cse122-2551261040/
     ├── preview.png
     ├── css/
     │   └── style.css
+    ├── js/
+    │   └── script.js
     └── images/
         ├── 1-vinh-ha-long.jpg
         ├── 2-son-doong.jpg
@@ -29,8 +31,9 @@ cse122-2551261040/
 
 | Tệp / thư mục | Vai trò |
 | --- | --- |
-| `index.html` | `<header>`, `<main>` chứa `<p class="intro">` và `<div class="wonder-grid">` với 6 `<article class="wonder-card">`, `<footer>`; nạp `css/style.css`. |
+| `index.html` | `<header>`, `<main>` chứa `<p class="intro">` và `<div class="wonder-grid">` với 6 `<article class="wonder-card">`, `<footer>`; nạp `css/style.css` và `js/script.js`. |
 | `css/style.css` | Toàn bộ CSS: nền `#2E7D32`, chữ `#FFEB3B`, đoạn dẫn `#1b5e20`, lưới `repeat(3, 1fr)`, `gap: 18px`, viền thẻ `1px solid #e0e6df`, ảnh `height: 150px; object-fit: cover`, responsive. |
+| `js/script.js` | Hiển thị khung thay thế màu xanh (`.image-fallback`) khi ảnh chưa có trong `images/`, giữ lưới 3×2 không bị vỡ; khi có ảnh thì không thay đổi gì. |
 | `images/` | 6 tệp ảnh theo đúng tên dưới đây. Code đã trỏ sẵn đường dẫn. |
 
 ## Usage (Cách chạy)
