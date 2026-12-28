@@ -1,0 +1,152 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.site-header,
+.site-footer {
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 20px;
+  font-size: 1.35rem;
+}
+
+.site-footer {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.calculator-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px */
+.calculator {
+  width: 320px;
+  max-width: 100%;
+  padding: 16px;
+  background-color: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình: nền xanh rêu tối #022c22, chữ xanh lá sáng #4ade80 */
+.display {
+  padding: 14px 12px;
+  margin-bottom: 14px;
+  background-color: #022c22;
+  border-radius: 10px;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  color: #4ade80;
+  overflow: hidden;
+}
+
+.expression {
+  min-height: 22px;
+  font-size: 16px;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.result {
+  margin-top: 4px;
+  font-size: 34px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+/* Bàn phím lưới 4 cột, gap 9px */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.key {
+  height: 54px;
+  padding: 0;
+  font-family: "Courier New", monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s, filter 0.2s;
+}
+
+.key:hover {
+  filter: brightness(1.15);
+}
+
+.key:active {
+  transform: scale(0.95);
+}
+
+.key:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.key-wide {
+  grid-column: span 2;
+}
+
+.key-number,
+.key-utility {
+  background-color: #25313f;
+}
+
+.key-operator {
+  background-color: #0d6efd;
+}
+
+.key-clear {
+  background-color: #dc2626;
+}
+
+.key-equal {
+  background-color: #16a34a;
+}
+
+@media (max-width: 380px) {
+  .calculator {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .key {
+    height: 48px;
+  }
+
+  .result {
+    font-size: 28px;
+  }
+}
